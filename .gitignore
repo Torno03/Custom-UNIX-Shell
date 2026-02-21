@@ -1,0 +1,11 @@
+# Build artifacts
+*.o
+*.out
+*.exe
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+
+# Generated filesystem image
+*.img
